@@ -1,11 +1,11 @@
 {
-  "code": 7,
-  "name": "1.6",
-  "file": "NavigationProMax-1.6.apk",
-  "size": 829507,
-  "sha256": "367f5a7412d865ce24a658f3aa04b3d5977118bce74063bf8784c7959ccad7ca",
+  "code": 8,
+  "name": "1.7",
+  "file": "NavigationProMax-1.7.apk",
+  "size": 833670,
+  "sha256": "915e97aa4fd366f77572c1e2d655497e18123b8dae369b223ea5df4f0e6dbf54",
   "notes": {
-    "en": "Merge trips in My trips into one route, with one replay and one video. You can split them again.",
-    "id": "Gabung beberapa perjalanan di Perjalanan saya jadi satu rute, dengan satu putar ulang dan satu video. Bisa dipisah lagi."
+    "en": "Settings now has a What's new page that shows what each version brought. It works without internet. Every new version adds its own part at the top.",
+    "id": "Pengaturan sekarang punya halaman Yang baru, berisi apa yang baru di setiap versi. Bisa dibaca tanpa internet. Setiap versi baru menambah bagiannya sendiri di paling atas."
   }
 }
