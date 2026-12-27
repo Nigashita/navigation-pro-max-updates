@@ -1,11 +1,11 @@
 {
-  "code": 5,
-  "name": "1.4",
-  "file": "NavigationProMax-1.4.apk",
-  "size": 821241,
-  "sha256": "9829355b5a3c4a6ad5947b735c3207487241d2b0e7317d5bc969dfd4783825c6",
+  "code": 6,
+  "name": "1.5",
+  "file": "NavigationProMax-1.5.apk",
+  "size": 825337,
+  "sha256": "448f820f86ef2f7b06360521822b383525c204b46531e194ed12798ee1098326",
   "notes": {
-    "en": "A button records your trips for 24 hours, also with the app closed. Driving over 10 km/h turns it on by itself. New versions are found each time the app opens.",
-    "id": "Tombol untuk merekam perjalanan selama 24 jam, juga saat aplikasi ditutup. Berkendara di atas 10 km/jam menyalakannya sendiri. Versi baru dicari setiap aplikasi dibuka."
+    "en": "Recording turns off 10 minutes after you stop moving, instead of after 24 hours. New button: see live traffic in Google Maps.",
+    "id": "Perekaman mati sendiri 10 menit setelah Anda berhenti bergerak, bukan setelah 24 jam. Tombol baru: lihat lalu lintas langsung di Google Maps."
   }
 }
