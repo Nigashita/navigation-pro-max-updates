@@ -1,11 +1,11 @@
 {
-  "code": 6,
-  "name": "1.5",
-  "file": "NavigationProMax-1.5.apk",
-  "size": 825337,
-  "sha256": "448f820f86ef2f7b06360521822b383525c204b46531e194ed12798ee1098326",
+  "code": 7,
+  "name": "1.6",
+  "file": "NavigationProMax-1.6.apk",
+  "size": 829507,
+  "sha256": "367f5a7412d865ce24a658f3aa04b3d5977118bce74063bf8784c7959ccad7ca",
   "notes": {
-    "en": "Recording turns off 10 minutes after you stop moving, instead of after 24 hours. New button: see live traffic in Google Maps.",
-    "id": "Perekaman mati sendiri 10 menit setelah Anda berhenti bergerak, bukan setelah 24 jam. Tombol baru: lihat lalu lintas langsung di Google Maps."
+    "en": "Merge trips in My trips into one route, with one replay and one video. You can split them again.",
+    "id": "Gabung beberapa perjalanan di Perjalanan saya jadi satu rute, dengan satu putar ulang dan satu video. Bisa dipisah lagi."
   }
 }
