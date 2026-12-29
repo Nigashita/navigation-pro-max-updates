@@ -1,11 +1,11 @@
 {
-  "code": 8,
-  "name": "1.7",
-  "file": "NavigationProMax-1.7.apk",
-  "size": 833670,
-  "sha256": "915e97aa4fd366f77572c1e2d655497e18123b8dae369b223ea5df4f0e6dbf54",
+  "code": 9,
+  "name": "1.8",
+  "file": "NavigationProMax-1.8.apk",
+  "size": 837766,
+  "sha256": "ceaed429aec8f7aca59edd399e2a6d568dd951052977ad9c964d6f15703abf79",
   "notes": {
-    "en": "Settings now has a What's new page that shows what each version brought. It works without internet. Every new version adds its own part at the top.",
-    "id": "Pengaturan sekarang punya halaman Yang baru, berisi apa yang baru di setiap versi. Bisa dibaca tanpa internet. Setiap versi baru menambah bagiannya sendiri di paling atas."
+    "en": "The app no longer asks for your location while the phone lies still, the map is closed and no trip is running. Before, it asked for a rough position every few minutes. Checks whether you started driving end sooner when you are not going anywhere, which saves battery. Recording still turns on by itself above 10 km/h, also with the app closed. It can start a few minutes late if the phone notices the movement late.",
+    "id": "Aplikasi tidak lagi meminta lokasi saat HP diam, peta ditutup, dan tidak ada perjalanan. Sebelumnya, posisi kasar diminta setiap beberapa menit. Pemeriksaan apakah Anda mulai berkendara selesai lebih cepat kalau Anda tidak ke mana-mana, jadi lebih hemat baterai. Perekaman tetap menyala sendiri di atas 10 km/jam, juga saat aplikasi ditutup. Mulainya bisa terlambat beberapa menit kalau HP terlambat menyadari gerakan."
   }
 }
